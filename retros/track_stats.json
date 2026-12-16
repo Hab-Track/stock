@@ -37687,12 +37687,6 @@
     ]
   },
   "2026-12-15": {
-    "anubisrp.com": [
-      "11349 badges",
-      "25462 furnis",
-      "6428 clothes",
-      "369 effects"
-    ],
     "atlantaserver.me": [
       "13647 badges",
       "7352 clothes",
@@ -37755,12 +37749,6 @@
       "2409 clothes",
       "559 effects"
     ],
-    "habbo.com": [
-      "12591 badges",
-      "18605 furnis",
-      "11690 clothes",
-      "252 effects"
-    ],
     "habbo.st": [
       "25839 badges",
       "35618 furnis",
@@ -37797,18 +37785,6 @@
       "5390 clothes",
       "548 effects"
     ],
-    "habboz.ws": [
-      "12042 badges",
-      "63991 furnis",
-      "1596 clothes",
-      "449 effects"
-    ],
-    "habbzhotel.it": [
-      "10952 badges",
-      "95725 furnis",
-      "9457 clothes",
-      "804 effects"
-    ],
     "habcity.pw": [
       "12581 badges",
       "52651 furnis",
@@ -37816,10 +37792,7 @@
       "252 effects"
     ],
     "hablix.org": [
-      "10736 badges",
-      "18694 furnis",
-      "3090 clothes",
-      "909 effects"
+      "18694 furnis"
     ],
     "habstar.nu": [
       "10638 badges",
@@ -37841,12 +37814,6 @@
       "56450 furnis",
       "9437 clothes",
       "902 effects"
-    ],
-    "hebboz.es": [
-      "7921 badges",
-      "44293 furnis",
-      "6734 clothes",
-      "459 effects"
     ],
     "hobba.tv": [
       "34122 furnis",
@@ -37884,10 +37851,7 @@
       "466 effects"
     ],
     "leethotel.biz": [
-      "10699 badges",
-      "41013 furnis",
-      "5092 clothes",
-      "466 effects"
+      "5092 clothes"
     ],
     "lumohotel.com": [
       "26501 badges",
@@ -37913,12 +37877,6 @@
       "4158 clothes",
       "204 effects"
     ],
-    "peacehotel.my": [
-      "14009 badges",
-      "21592 furnis",
-      "4443 clothes",
-      "482 effects"
-    ],
     "spacehotell.nl": [
       "9119 badges",
       "26276 furnis",
@@ -37939,6 +37897,56 @@
     ],
     "xkekos.tv": [
       "62443 furnis"
+    ]
+  },
+  "2026-12-16": {
+    "anubisrp.com": [
+      "11349 badges",
+      "25462 furnis",
+      "6428 clothes",
+      "369 effects"
+    ],
+    "habbo.com": [
+      "12593 badges",
+      "18647 furnis",
+      "11690 clothes",
+      "252 effects"
+    ],
+    "habboz.ws": [
+      "12042 badges",
+      "63991 furnis",
+      "1596 clothes",
+      "449 effects"
+    ],
+    "habbzhotel.it": [
+      "10952 badges",
+      "95725 furnis",
+      "9457 clothes",
+      "804 effects"
+    ],
+    "hablix.org": [
+      "10736 badges",
+      "18694 furnis",
+      "3090 clothes",
+      "909 effects"
+    ],
+    "hebboz.es": [
+      "7921 badges",
+      "44293 furnis",
+      "6734 clothes",
+      "459 effects"
+    ],
+    "leethotel.biz": [
+      "10699 badges",
+      "41013 furnis",
+      "5092 clothes",
+      "466 effects"
+    ],
+    "peacehotel.my": [
+      "14009 badges",
+      "21592 furnis",
+      "4443 clothes",
+      "482 effects"
     ]
   }
 }
