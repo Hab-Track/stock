@@ -1,32 +1,4 @@
 {
-  "leethotel.biz": {
-    "channel_id": 1268206626414919771,
-    "retro_info": {
-      "site": "https://leethotel.biz/",
-      "discord": "https://discord.gg/leet"
-    }
-  },
-  "hablix.org": {
-    "channel_id": 1366394573152063499,
-    "retro_info": {
-      "site": "https://hablix.org",
-      "discord": "https://discord.gg/xVEF7eZBrk"
-    }
-  },
-  "habbzhotel.it": {
-    "channel_id": 1426225031557681224,
-    "retro_info": {
-      "site": "https://habbzhotel.it",
-      "discord": "https://discord.gg/uYRSdYcpEC"
-    }
-  },
-  "hebboz.es": {
-    "channel_id": 1503445529559044209,
-    "retro_info": {
-      "site": "https://hebboz.es",
-      "discord": "https://discord.gg/f2rBsvBbPw"
-    }
-  },
   "anubisrp.com": {
     "channel_id": 1337931037338107996,
     "retro_info": {
@@ -34,109 +6,35 @@
       "discord": "https://discord.gg/JGsrpHtb37"
     }
   },
-  "habboz.ws": {
-    "channel_id": 1268205401372102789,
+  "atlantaserver.me": {
+    "channel_id": 1268205270014890078
+  },
+  "bobba.li": {
+    "channel_id": 1429183834733412506,
     "retro_info": {
-      "site": "https://habboz.ws",
-      "discord": "https://discord.gg/habboz"
+      "site": "https://bobba.li",
+      "discord": "https://discord.gg/qHAxGHHt43"
     }
   },
-  "peacehotel.my": {
-    "channel_id": 1339175476106629131,
+  "dawnrp.com": {
+    "channel_id": 1583096580821749800,
     "retro_info": {
-      "site": "https://peacehotel.my",
-      "discord": "https://discord.gg/Npq4jM49Fy"
+      "site": "https://dawnrp.com",
+      "discord": "https://discord.gg/NtwqmDDXEm"
     }
   },
-  "habbo2007.com": {
-    "channel_id": 1582707035324289166,
+  "fantasy.lu": {
+    "channel_id": 1268205276826308628,
     "retro_info": {
-      "site": "https://habbo2007.com",
-      "discord": null
+      "site": "https://fantasy.lu",
+      "discord": "https://discord.gg/fantasylu"
     }
   },
-  "habbix.me": {
-    "channel_id": 1268205279993004032,
+  "fresh-hotel.org": {
+    "channel_id": 1337132398080430192,
     "retro_info": {
-      "site": "https://habbix.me",
-      "discord": "https://discord.gg/r84DN5Jdqw"
-    }
-  },
-  "habboon.pw": {
-    "channel_id": 1268205358338281616,
-    "retro_info": {
-      "site": "https://habboon.pw",
-      "discord": "https://discord.gg/habboon"
-    }
-  },
-  "nohab.ws": {
-    "channel_id": 1352629966617055282,
-    "retro_info": {
-      "site": "https://nohab.ws",
-      "discord": "https://discord.gg/jAsGJVNaEv"
-    }
-  },
-  "habblet.city": {
-    "channel_id": 1268205315598585888,
-    "retro_info": {
-      "site": "https://habblet.city",
-      "discord": "https://discord.gg/habblet"
-    }
-  },
-  "leet.city": {
-    "channel_id": 1268206618487816214,
-    "retro_info": {
-      "site": "https://leet.city",
-      "discord": "https://discord.gg/eVrxjjQfJj"
-    }
-  },
-  "habcity.pw": {
-    "channel_id": 1579441186031009904,
-    "retro_info": {
-      "site": "https://habcity.pw",
-      "discord": null
-    }
-  },
-  "wibbo.org": {
-    "channel_id": 1268206671503556632,
-    "retro_info": {
-      "site": "https://wibbo.org",
-      "discord": "https://discord.gg/wibbo-tm-communaute-416577215573262347"
-    }
-  },
-  "leet.bz": {
-    "channel_id": 1579936573934534989,
-    "retro_info": {
-      "site": "https://leet.bz",
-      "discord": null
-    }
-  },
-  "xkekos.tv": {
-    "channel_id": 1268206705167171749,
-    "retro_info": {
-      "site": "https://xkekos.tv",
-      "discord": "https://discord.gg/xkekos"
-    }
-  },
-  "metrohotel.net": {
-    "channel_id": 1554953351605780492,
-    "retro_info": {
-      "site": "https://metrohotel.net",
-      "discord": null
-    }
-  },
-  "spacehotell.nl": {
-    "channel_id": 1268206663832440964,
-    "retro_info": {
-      "site": "https://spacehotell.nl",
-      "discord": "<https://discord.gg/spacehotel-nl-be-581626037889269762>"
-    }
-  },
-  "hobba.tv": {
-    "channel_id": 1463596191089688710,
-    "retro_info": {
-      "site": "https://hobba.tv",
-      "discord": "https://discord.com/invite/f8KsUyqN"
+      "site": "https://fresh-hotel.org",
+      "discord": "https://discord.gg/3EWX6jRsZ7"
     }
   },
   "gthotel.org": {
@@ -146,11 +44,46 @@
       "discord": "https://discord.gg/nCGAWsJbaG"
     }
   },
-  "dawnrp.com": {
-    "channel_id": 1583096580821749800,
+  "habbix.me": {
+    "channel_id": 1268205279993004032,
     "retro_info": {
-      "site": "https://dawnrp.com",
-      "discord": null
+      "site": "https://habbix.me",
+      "discord": "https://discord.gg/r84DN5Jdqw"
+    }
+  },
+  "habblet.city": {
+    "channel_id": 1268205315598585888,
+    "retro_info": {
+      "site": "https://habblet.city",
+      "discord": "https://discord.gg/habblet"
+    }
+  },
+  "habblive.in": {
+    "channel_id": 1326999674111918100,
+    "retro_info": {
+      "site": "https://habblive.in",
+      "discord": "https://discord.com/invite/habblive"
+    }
+  },
+  "habbmoon.fr": {
+    "channel_id": 1416527380176179280,
+    "retro_info": {
+      "site": "https://habbmoon.fr",
+      "discord": "https://discord.gg/H4qe3SRZKa"
+    }
+  },
+  "habbo-alpha.eu": {
+    "channel_id": 1548415722412310600,
+    "retro_info": {
+      "site": "https://habbo-alpha.eu",
+      "discord": "https://discord.gg/t6MfPxnd6d"
+    }
+  },
+  "habbo.ax": {
+    "channel_id": 1481675219969249500,
+    "retro_info": {
+      "site": "https://habbo.ax",
+      "discord": "https://discord.gg/NAQDe8TJWX"
     }
   },
   "habbo.st": {
@@ -160,18 +93,116 @@
       "discord": "https://discord.gg/habbo"
     }
   },
+  "habbo2007.com": {
+    "channel_id": 1582707035324289166,
+    "retro_info": {
+      "site": "https://habbo2007.com",
+      "discord": null
+    }
+  },
+  "habbocity.fr": {
+    "channel_id": 1268205322112077877,
+    "retro_info": {
+      "site": "https://habbocity.fr",
+      "discord": "https://discord.gg/citycom"
+    }
+  },
+  "habboon.pw": {
+    "channel_id": 1268205358338281616,
+    "retro_info": {
+      "site": "https://habboon.pw",
+      "discord": "https://discord.gg/habboon"
+    }
+  },
+  "habborp.city": {
+    "channel_id": 1429179353853595831,
+    "retro_info": {
+      "site": "https://habborp.city",
+      "discord": "https://discord.gg/eS9dj444EV"
+    }
+  },
+  "habbosk.us": {
+    "channel_id": 1396901814032666748,
+    "retro_info": {
+      "site": "https://habbosk.us",
+      "discord": "https://discord.gg/habbosk"
+    }
+  },
+  "habbox.co": {
+    "channel_id": 1268205370850152618,
+    "retro_info": {
+      "site": "https://habbox.co",
+      "discord": "https://discord.gg/gmqRFgbmge"
+    }
+  },
+  "habboz.ws": {
+    "channel_id": 1268205401372102789,
+    "retro_info": {
+      "site": "https://habboz.ws",
+      "discord": "https://discord.gg/habboz"
+    }
+  },
+  "habbzhotel.it": {
+    "channel_id": 1426225031557681224,
+    "retro_info": {
+      "site": "https://habbzhotel.it",
+      "discord": "https://discord.gg/uYRSdYcpEC"
+    }
+  },
+  "habcity.pw": {
+    "channel_id": 1579441186031009904,
+    "retro_info": {
+      "site": "https://habcity.pw",
+      "discord": null
+    }
+  },
+  "hablix.org": {
+    "channel_id": 1366394573152063499,
+    "retro_info": {
+      "site": "https://hablix.org",
+      "discord": "https://discord.gg/xVEF7eZBrk"
+    }
+  },
   "habstar.nu": {
     "channel_id": 1553422747399356416,
     "retro_info": {
       "site": "https://habstar.nu",
-      "discord": null
+      "discord": "https://discord.gg/gSrVSv5kVs"
     }
   },
-  "habbo.ax": {
-    "channel_id": 1481675219969249500,
+  "habz.es": {
+    "channel_id": 1550966214837141694,
     "retro_info": {
-      "site": "https://habbo.ax",
-      "discord": "https://discord.gg/NAQDe8TJWX"
+      "site": "https://habz.es",
+      "discord": "https://discord.gg/habz"
+    }
+  },
+  "haddoz.net": {
+    "channel_id": 1268205443566665750,
+    "retro_info": {
+      "site": "https://haddoz.net",
+      "discord": "https://discord.gg/UmVKqqQCgH"
+    }
+  },
+  "hartico.tv": {
+    "channel_id": 1268205447513378906,
+    "retro_info": {
+      "site": "https://hartico.tv",
+      "discord": "https://discord.gg/hartico"
+    }
+  },
+  "hebboz.es": {
+    "channel_id": 1503445529559044209,
+    "retro_info": {
+      "site": "https://hebboz.es",
+      "discord": "https://discord.gg/f2rBsvBbPw"
+    }
+  },
+  "hobba.tv": {
+    "channel_id": 1463596191089688710,
+    "retro_info": {
+      "site": "https://hobba.tv",
+      "discord": "https://discord.com/invite/f8KsUyqN"
     }
   },
   "hobbaz.es": {
@@ -188,11 +219,32 @@
       "discord": "https://discord.gg/GsuNAcWpaq"
     }
   },
-  "fresh-hotel.org": {
-    "channel_id": 1337132398080430192,
+  "ironhotel.org": {
+    "channel_id": 1268206583494742118,
     "retro_info": {
-      "site": "https://fresh-hotel.org",
-      "discord": "https://discord.gg/3EWX6jRsZ7"
+      "site": "https://ironhotel.org",
+      "discord": "https://discord.gg/ironhotel"
+    }
+  },
+  "leet.bz": {
+    "channel_id": 1579936573934534989,
+    "retro_info": {
+      "site": "https://leet.bz",
+      "discord": "https://discord.gg/eVQh5gQkUj"
+    }
+  },
+  "leet.city": {
+    "channel_id": 1268206618487816214,
+    "retro_info": {
+      "site": "https://leet.city",
+      "discord": "https://discord.gg/eVrxjjQfJj"
+    }
+  },
+  "leethotel.biz": {
+    "channel_id": 1268206626414919771,
+    "retro_info": {
+      "site": "https://leethotel.biz/",
+      "discord": "https://discord.gg/leet"
     }
   },
   "lumohotel.com": {
@@ -202,11 +254,11 @@
       "discord": "https://discord.gg/cjNR3tcNfp"
     }
   },
-  "habbmoon.fr": {
-    "channel_id": 1416527380176179280,
+  "metrohotel.net": {
+    "channel_id": 1554953351605780492,
     "retro_info": {
-      "site": "https://habbmoon.fr",
-      "discord": "https://discord.gg/H4qe3SRZKa"
+      "site": "https://metrohotel.net",
+      "discord": "https://discord.gg/ZGptpTSxAa"
     }
   },
   "nabbo.es": {
@@ -216,56 +268,25 @@
       "discord": "https://discord.gg/4wra62kDKp"
     }
   },
-  "bobba.li": {
-    "channel_id": 1429183834733412506,
+  "nohab.ws": {
+    "channel_id": 1352629966617055282,
     "retro_info": {
-      "site": "https://bobba.li",
-      "discord": "https://discord.gg/qHAxGHHt43"
+      "site": "https://nohab.ws",
+      "discord": "https://discord.gg/jAsGJVNaEv"
     }
   },
-  "habbox.co": {
-    "channel_id": 1268205370850152618,
+  "peacehotel.my": {
+    "channel_id": 1339175476106629131,
     "retro_info": {
-      "site": "https://habbox.co",
-      "discord": "https://discord.gg/gmqRFgbmge"
+      "site": "https://peacehotel.my",
+      "discord": "https://discord.gg/Npq4jM49Fy"
     }
   },
-  "hartico.tv": {
-    "channel_id": 1268205447513378906,
+  "spacehotell.nl": {
+    "channel_id": 1268206663832440964,
     "retro_info": {
-      "site": "https://hartico.tv",
-      "discord": "https://discord.gg/hartico"
-    }
-  },
-  "habbo-alpha.eu": {
-    "channel_id": 1548415722412310600,
-    "retro_info": {
-      "site": "https://habbo-alpha.eu",
-      "discord": "https://discord.gg/t6MfPxnd6d"
-    }
-  },
-  "haddoz.net": {
-    "channel_id": 1268205443566665750,
-    "retro_info": {
-      "site": "https://haddoz.net",
-      "discord": "https://discord.gg/UmVKqqQCgH"
-    }
-  },
-  "habbocity.fr": {
-    "channel_id": 1268205322112077877,
-    "retro_info": {
-      "site": "https://habbocity.fr",
-      "discord": "https://discord.gg/citycom"
-    }
-  },
-  "atlantaserver.me": {
-    "channel_id": 1268205270014890078
-  },
-  "habbosk.us": {
-    "channel_id": 1396901814032666748,
-    "retro_info": {
-      "site": "https://habbosk.us",
-      "discord": "https://discord.gg/habbosk"
+      "site": "https://spacehotell.nl",
+      "discord": "<https://discord.gg/spacehotel-nl-be-581626037889269762>"
     }
   },
   "vergerp.com": {
@@ -275,39 +296,18 @@
       "discord": "https://discord.gg/pTjGf3qvgs"
     }
   },
-  "habz.es": {
-    "channel_id": 1550966214837141694,
+  "wibbo.org": {
+    "channel_id": 1268206671503556632,
     "retro_info": {
-      "site": "https://habz.es",
-      "discord": null
+      "site": "https://wibbo.org",
+      "discord": "https://discord.gg/wibbo-tm-communaute-416577215573262347"
     }
   },
-  "ironhotel.org": {
-    "channel_id": 1268206583494742118,
+  "xkekos.tv": {
+    "channel_id": 1268206705167171749,
     "retro_info": {
-      "site": "https://ironhotel.org",
-      "discord": "https://discord.gg/ironhotel"
-    }
-  },
-  "fantasy.lu": {
-    "channel_id": 1268205276826308628,
-    "retro_info": {
-      "site": "https://fantasy.lu",
-      "discord": "https://discord.gg/fantasylu"
-    }
-  },
-  "habborp.city": {
-    "channel_id": 1429179353853595831,
-    "retro_info": {
-      "site": "https://habborp.city",
-      "discord": "https://discord.gg/eS9dj444EV"
-    }
-  },
-  "habblive.in": {
-    "channel_id": 1326999674111918100,
-    "retro_info": {
-      "site": "https://habblive.in",
-      "discord": "https://discord.com/invite/habblive"
+      "site": "https://xkekos.tv",
+      "discord": "https://discord.gg/xkekos"
     }
   }
 }
