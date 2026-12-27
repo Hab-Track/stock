@@ -1,15 +1,3 @@
-"""
-Animated Hab Track logo, recreated with Manim to match habtrack.gif.
-
-MP4:          manim -qh habtrack_logo.py HabTrackLogo
-Still image:  manim -qh -s habtrack_logo.py HabTrackLogoStill
-GIF:          manim --format=png habtrack_logo.py HabTrackLogo
-              ffmpeg -framerate 50 -i media/images/habtrack_logo/HabTrackLogo%04d.png \
-                  -vf "split[s0][s1];[s0]palettegen=max_colors=64:stats_mode=full[p];[s1][p]paletteuse=dither=none" \
-                  -loop 0 habtrack.gif
-Transparent versions: see habtrack_alpha.py
-"""
-
 from __future__ import annotations
 
 import numpy as np
@@ -29,7 +17,7 @@ from manim import (
 GIF_SIZE = 1332
 FRAME_UNITS = 8.0
 FPS = 50
-BG_COLOR = "#1A1A1A"
+BG_COLOR = "#212121"
 FG_COLOR = "#FFFFFF"
 
 STROKE_PX = 37.6
