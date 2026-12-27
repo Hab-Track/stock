@@ -232,7 +232,7 @@
     "date": "14/08/2026"
   },
   "sadierp.com": {
-    "status": "CLosed",
+    "status": "Closed",
     "date": "27/08/2026"
   },
   "hsmile.me": {
@@ -258,5 +258,9 @@
   "ducket.city": {
     "status": "Captcha",
     "date": "20/12/2026"
+  },
+  "anubisrp.com": {
+    "status": "Closed",
+    "date": "21/12/2026"
   }
 }
